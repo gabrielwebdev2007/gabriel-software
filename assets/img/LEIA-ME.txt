@@ -1,0 +1,2 @@
+foto.jpg é a versão recortada e centralizada usada no perfil.
+foto-original.jpg mantém a fotografia original enviada.

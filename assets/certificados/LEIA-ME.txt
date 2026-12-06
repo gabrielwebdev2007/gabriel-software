@@ -1,0 +1,1 @@
+Coloque nesta pasta os arquivos PDF dos certificados com os nomes indicados no arquivo LEIA-ME.txt da pasta principal.
